@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="MainPageLayout.css">
+    </head>
+    <body>
+        <div class="mainheader flex-column">
+            <h1>WeatherToday</h1>
+            <div class="search">
+                <input id="localfind" class="searcharea" placeholder="Tìm kiếm" type="text">
+                <button id="searchbutton" class="searchbutton">Tìm</button>
+            </div>
+        </div>
+        <div class="MainReport flex-row">
+            <div class="weatherreport">
+                <div class="currentweather flex-column">
+                    <div class="location-row flex-row">
+                        <p id="locationID" class="location"></p>
+                        <p id="timeID" class="normal-title text-small text-left"></p>
+                    </div>
+                    <div class="temperature flex-row">
+                        <p id="TempID" class="CurrentTemp"></p>
+                        <img id="weathericon" class="weathericon">
+                    </div>
+                    <p id="weathermain" class="normal-title text-left text-big"></p>
+                    <div id="detail" class="detail flex-row">
+                        <div class="detailblock flex-column">
+                            <div class="titledetail flex-row">
+                                <img class="detailicon" src="resources/visibility_icon.png">
+                                <p class="normal-title text-left text-small">Visibility</p>
+                            </div>
+                            <span id="visibility" class="normal-title text-right text-big">10 km/h</span>
+                        </div>
+                        <div class="detailblock flex-column">
+                            <div class="titledetail flex-row">
+                                <img class="detailicon" src="resources/windspeed_icon.png">
+                                <p class="normal-title text-left text-small">Wind Speed</p>
+                            </div>
+                            <span id="windspeed" class="normal-title text-right text-big">6 m/s</span>
+                        </div>
+                        <div class="detailblock flex-column">
+                            <div class="titledetail flex-row">
+                                <img class="detailicon" src="resources/humidity_icon.png">
+                                <p class="normal-title text-left text-small">Humidity</p>
+                            </div>
+                            <span id="humidity" class="normal-title text-right text-big">36 %</span>
+                        </div>
+                        <div class="detailblock flex-column">
+                            <div class="titledetail flex-row">
+                                <img class="detailicon" src="resources/pressure_icon.png">
+                                <p class="normal-title text-left text-small">Pressure</p>
+                            </div>
+                            <span id="pressure" class="normal-title text-right text-big">1010 mb</span>
+                        </div>
+                        <div class="detailblock flex-column">
+                            <div class="titledetail flex-row">
+                                <img class="detailicon" src="resources/temperature_icon.png">
+                                <p class="normal-title text-left text-small">Feel Like</p>
+                            </div>
+                            <span id="feellike" class="normal-title text-right text-big">1010 mb</span>
+                        </div>
+                    </div>
+                    <div class="detail flex-row">
+                        <div class="detailblock sunrise flex-column">
+                            <div class="titledetail flex-row">
+                                <img class="detailicon" src="resources/sunrise_icon.png">
+                                <p class="normal-title text-left text-small">Sunrise</p>
+                            </div>
+                            <span id="sunrise" class="normal-title text-right text-big">1010 mb</span>
+                        </div>
+                        <div class="detailblock sunset flex-column">
+                            <div class="titledetail flex-row">
+                                <img class="detailicon" src="resources/sunset_icon.png">
+                                <p class="normal-title text-left text-small">Sunset</p>
+                            </div>
+                            <span id="sunset" class="normal-title text-right text-big">1010 mb</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="forcecast" class="Forecast flex-column"></div>
+        </div>
+        <script src="MainPageLogic.js"></script>
+    </body>
+</html>
